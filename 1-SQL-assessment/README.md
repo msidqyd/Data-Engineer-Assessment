@@ -1,4 +1,4 @@
-# Retail Data Warehouse – Mock Data Generation & Analytics (BigQuery)
+# Retail Data & Query (BigQuery)
 
 ## Overview
 This project simulates a **retail data warehouse** by generating realistic mock data and loading it into **Google BigQuery**.  
