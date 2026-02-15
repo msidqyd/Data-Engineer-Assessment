@@ -1,0 +1,26 @@
+branch_name,total_incoming,total_outgoing,current_stock_level,total_expired,turnover_rate
+Bandung - Jawa Barat,1536,2381,-1366,2856,28.01
+Lampung - Lampung,1771,1861,-896,2475,4.25
+Jayapura - Papua,2224,2344,-945,2572,3.67
+Yogyakarta - DI Yogyakarta,2130,2661,-395,2080,3.07
+Jakarta Barat - DKI Jakarta,2479,2369,-816,2969,2.85
+Denpasar - Bali,2171,2448,-324,1719,2.65
+Semarang - Jawa Tengah,2446,1881,-904,3371,2.44
+Makassar - Sulawesi Selatan,2078,2626,100,1281,2.41
+Manado - Sulawesi Utara,1506,2012,356,1887,2.16
+Banjarmasin - Kalimantan Selatan,2704,2292,-509,1894,2.09
+Samarinda - Kalimantan Timur,2588,2440,-64,2557,1.93
+Palangkaraya - Kalimantan Tengah,2101,1877,155,2387,1.66
+Surabaya - Jawa Timur,2043,1577,660,1786,1.17
+Pekanbaru - Riau,3498,2328,599,2769,1.14
+Tangerang - Banten,3022,2259,1823,1763,0.93
+Padang - Sumatera Barat,2725,1678,1137,1485,0.87
+Medan - Sumatera Utara,2900,1922,1790,2002,0.82
+Jakarta Selatan - DKI Jakarta,3097,2043,2266,2057,0.76
+Balikpapan - Kalimantan Timur,2785,1160,1069,2374,0.6
+Malang - Jawa Timur,2992,1602,2631,2026,0.57
+Palembang - Sumatera Selatan,2417,892,823,2868,0.55
+Bekasi - Jawa Barat,2364,1013,2446,2160,0.42
+Pontianak - Kalimantan Barat,1034,1605,-2073,2994,-3.09
+Mataram - NTB,943,2481,-1675,1519,-6.78
+Jakarta Timur - DKI Jakarta,1540,2367,-1604,1839,-73.97

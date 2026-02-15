@@ -1,0 +1,70 @@
+product_1,product_1_name,product_1_category,product_2,product_2_name,product_2_category,co_occurrence_count
+P00441,Detergent Medium,Household,P00444,Milk Medium,Food,4
+P00103,Shampoo Large,Personal Care,P00136,Chips Small,Food,4
+P00388,Detergent Large,Household,P00421,Mineral Water Small,Beverage,4
+P00524,Noodles Small,Food,P00842,Milk Regular,Food,4
+P00001,Bread Small,Food,P00687,Cola Medium,Beverage,3
+P00024,Noodles Small,Food,P00713,Detergent Premium,Household,3
+P00063,Shampoo Large,Personal Care,P00541,Mineral Water Large,Beverage,3
+P00071,Chips Medium,Food,P00551,Noodles Small,Food,3
+P00094,Shampoo Medium,Personal Care,P00263,Instant Coffee Large,Beverage,3
+P00122,Chips Large,Food,P00453,Bread Large,Food,3
+P00126,Cola Medium,Beverage,P00514,Instant Coffee Medium,Beverage,3
+P00177,Mineral Water Medium,Beverage,P00235,Shampoo Medium,Personal Care,3
+P00185,Cola Medium,Beverage,P00776,Cheese Regular,Food,3
+P00193,Milk Large,Food,P00537,Mineral Water Medium,Beverage,3
+P00211,Cola Small,Beverage,P00815,Conditioner Economy,Personal Care,3
+P00218,Shampoo Small,Personal Care,P00816,Mineral Water Premium,Beverage,3
+P00252,Mineral Water Large,Beverage,P00334,Detergent Medium,Household,3
+P00268,Shampoo Large,Personal Care,P00427,Milk Small,Food,3
+P00300,Detergent Medium,Household,P00479,Cola Small,Beverage,3
+P00301,Bread Medium,Food,P00856,Shampoo Regular,Personal Care,3
+P00321,Chips Medium,Food,P00583,Instant Coffee Large,Beverage,3
+P00324,Cola Large,Beverage,P00623,Milk Large,Food,3
+P00340,Bread Small,Food,P00811,Shampoo Economy,Personal Care,3
+P00341,Milk Large,Food,P00987,Chocolate Premium,Food,3
+P00365,Bread Small,Food,P00962,Shampoo Premium,Personal Care,3
+P00390,Shampoo Small,Personal Care,P00618,Instant Coffee Small,Beverage,3
+P00399,Detergent Large,Household,P00999,Floor Cleaner Economy,Household,3
+P00405,Bread Large,Food,P00468,Bread Medium,Food,3
+P00417,Cola Large,Beverage,P00446,Mineral Water Small,Beverage,3
+P00424,Cola Large,Beverage,P00580,Noodles Small,Food,3
+P00446,Mineral Water Small,Beverage,P00871,Biscuits Economy,Food,3
+P00490,Instant Coffee Large,Beverage,P00762,Shampoo Economy,Personal Care,3
+P00554,Cola Large,Beverage,P00917,Cola Economy,Beverage,3
+P00561,Mineral Water Large,Beverage,P00826,Shampoo Regular,Personal Care,3
+P00635,Cola Small,Beverage,P00725,Shampoo Regular,Personal Care,3
+P00684,Instant Coffee Small,Beverage,P00751,Toothpaste Economy,Personal Care,3
+P00697,Cola Medium,Beverage,P00884,Mineral Water Regular,Beverage,3
+P00083,Noodles Medium,Food,P00294,Shampoo Large,Personal Care,3
+P00097,Cola Small,Beverage,P00175,Cola Medium,Beverage,3
+P00123,Bread Large,Food,P00848,Instant Coffee Regular,Beverage,3
+P00144,Bread Large,Food,P00944,Detergent Premium,Household,3
+P00160,Instant Coffee Small,Beverage,P00975,Chips Economy,Food,3
+P00165,Milk Small,Food,P00968,Soup Regular,Food,3
+P00221,Milk Small,Food,P00932,Chips Premium,Food,3
+P00226,Instant Coffee Small,Beverage,P00832,Floor Cleaner Economy,Household,3
+P00240,Mineral Water Large,Beverage,P00467,Detergent Medium,Household,3
+P00267,Shampoo Large,Personal Care,P00887,Detergent Economy,Household,3
+P00273,Bread Medium,Food,P00334,Detergent Medium,Household,3
+P00275,Milk Small,Food,P00738,Chocolate Economy,Food,3
+P00360,Instant Coffee Large,Beverage,P00590,Instant Coffee Small,Beverage,3
+P00397,Shampoo Medium,Personal Care,P00441,Detergent Medium,Household,3
+P00398,Chips Large,Food,P00461,Bread Small,Food,3
+P00463,Noodles Small,Food,P00662,Bread Medium,Food,3
+P00860,Ground Coffee Premium,Beverage,P00987,Chocolate Premium,Food,3
+P00959,Conditioner Premium,Personal Care,P00971,Cheese Economy,Food,3
+P00007,Bread Medium,Food,P00469,Instant Coffee Small,Beverage,3
+P00082,Bread Medium,Food,P00613,Chips Medium,Food,3
+P00090,Noodles Large,Food,P00221,Milk Small,Food,3
+P00114,Shampoo Large,Personal Care,P00134,Noodles Medium,Food,3
+P00134,Noodles Medium,Food,P00896,Tea Economy,Beverage,3
+P00144,Bread Large,Food,P00501,Chips Medium,Food,3
+P00150,Noodles Medium,Food,P00775,Floor Cleaner Economy,Household,3
+P00151,Noodles Small,Food,P00914,Conditioner Economy,Personal Care,3
+P00260,Noodles Large,Food,P00803,Detergent Premium,Household,3
+P00322,Shampoo Medium,Personal Care,P00486,Instant Coffee Medium,Beverage,3
+P00356,Mineral Water Medium,Beverage,P00851,Juice Economy,Beverage,3
+P00441,Detergent Medium,Household,P00783,Shampoo Regular,Personal Care,3
+P00742,Tea Regular,Beverage,P00978,Biscuits Premium,Food,3
+P00129,Instant Coffee Small,Beverage,P00328,Noodles Small,Food,3
